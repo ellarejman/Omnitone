@@ -35,10 +35,164 @@
          </section>
     </header>
 
-    
+    <!-- main audio uploading -->
+    <main>
+        <!-- tones vs backing track, select workspace -->
+         <div>
+            <button type="button" id="upload-tone-button">
+                Upload Tone</button>
+            <button type="button" id="upload-track-button">
+                Upload Backing Track</button>
+        </div>
 
+
+        <!-- tone -->
+        <section id="tone-workspace">
+
+            <!-- tone slot -->
+            <div>
+                <label for="tone-slot">Tone slot</label>
+
+                <!-- NEED TO MAKE IT SO THESE NAMES ARE UPDATABLE -->
+                <select id="tone-slot">
+                    <option value="1">Tone 1</option>
+                    <option value="2">Tone 2</option>
+                    <option value="3">Tone 3</option>
+                    <option value="4">Tone 4</option>
+                </select>
+            </div>
+
+            <!-- tone name -->
+            <div>
+                <label for="tone-name">Tone name</label>
+
+                <input type="text" id="tone-name">
+            </div>
+
+            <!-- audio processing mode -->
+            <div>
+                <label>
+                    <input type="radio" name="tone mode" value="single" checked>
+                    One sample (of C) pitch-shifted for an octave
+                </label>
+
+                <label>
+                    <input type="radio" name="tone-mode" value="individual">
+                    Individual input notes
+                </label>
+            </div>
+
+            <!-- tone file input -->
+            <div>
+                <input type="file" id="tone-file" accept=".wav">
+                <p>WAV files only. 250 kB max.</p>
+            </div>
+
+            <!-- tone preview / remove -->
+            <div>
+                <button type="button">Preview</button>
+                <button type="button">Remove file</button>
+            </div>
+
+            <!-- note selection -->
+            <section id="note-selection">
+                <button type="button">C</button>
+                <button type="button">C#/Db</button>
+                <button type="button">D</button>
+                <button type="button">D#/Eb</button>
+                <button type="button">E</button>
+                <button type="button">F</button>
+                <button type="button">F#/Gb</button>
+                <button type="button">G</button>
+                <button type="button">G#/Ab</button>
+                <button type="button">A</button>
+                <button type="button">A#/Bb</button>
+                <button type="button">B</button>
+            </section>
+
+            <!-- tone file info -->
+            <p id="tone-file-info">
+                File name · Duration · File size
+            </p>
+
+            <!-- tone upload status -->
+            <div>
+                <p>Tone upload status message</p>
+            </div>
+
+        </section>
+
+        <!-- backing track -->
+        <section id="track-workspace" hidden>
+
+            <!-- backing track slot -->
+            <div>
+                <label for="track slot">Track slot</label>
+
+                <select id="track slot">
+                    <option value="1">Track 1</option>
+                    <option value="2">Track 2</option>
+                    <option value="3">Track 3</option>
+                    <option value="4">Track 4</option>
+                </select>
+            </div>
+
+            <!-- backing track name -->
+            <div>
+                <label for="track-name">Track name</label>
+                <input type="text" id="track-name">
+            </div>
+
+            <!-- backing track file input -->
+            <div>
+                <input type="file" id="track-file" accept=".wav">
+                <p>WAV files only. 8 MB max.</p>
+            </div>
+
+            <!-- preview and removal -->
+            <div>
+                <button type="button">Preview</button>
+                <button type="button">Remove file</button>
+            </div>
+
+            <!-- audio playback controls -->
+             <div id="track-player">
+                <audio controls>
+                    Your browser does not support audio playback.
+                </audio>
+             </div>
+
+             <p id="track-file-info">
+                File name · Duration · File size
+            </p>
+
+            <!-- track upload status -->
+            <div>
+                <p>Track upload status message</p>
+            </div>
+            
+        </section>
+
+    </main>
+
+
+    <!-- library storage -->
+
+    <footer>
+        <section>
+            <h2>Library Storage</h2>
+
+            <p>0 MB of 50 MB saved in browser.</p>
+
+            <!-- storage bar from css here -->
+            <div id="storage-bar"></div>
+
+            <p>Clearing your browser's site data will clear this data.</p>
+        </section>
+    </footer>
 
 </body>
+</html>
 
 
 

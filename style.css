@@ -1,0 +1,23 @@
+:root {
+    --background: #a2b9b7;
+    --panel: #c6d3dd;
+    --cream: #f3efc8;
+    --brown: #382714;
+    --green: #286219;
+    --orange: #d1813e;
+    --grey: #d9d9d9;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px 2.5%;
+    background-color: bar(--background);
+    color: #111;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+

@@ -15,9 +15,34 @@
 body {
     margin: 0;
     padding: 24px 2.5%;
-    background-color: bar(--background);
+    background-color: var(--background);
     color: #111;
     font-family: Arial, Helvetica, sans-serif;
 }
 
+
+header {
+    display: grid;
+
+    /* logo left, connections panel right*/
+    grid-template-columns: 1.2fr 1fr;
+
+    gap: 28px;
+    align-items: start;
+    margin-bottom: 20px;
+}
+
+header > div {
+    padding: 10px;
+}
+
+/* omnitone logo */
+header h1 {
+    color: var(--cream);
+    font-size: clamp(65px, 9vw, 120px);
+    font-weight: 900;
+    letter-spacing: -7px;
+    margin: 10px 0 0;
+    line-height: 0.9;
+}
 

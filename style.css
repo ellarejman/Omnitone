@@ -128,12 +128,12 @@ main > div:first-child {
     background: linear-gradient(
         to right,
         var(--panel) 0px,
-        var(--panel), 300px,
-        transparent 300px
+        var(--panel), 250px,
+        transparent 250px
     );
 
-    border-radius: 32px 0 0 0;
-    padding: 26px 44px 0;
+    border-radius: 0 0 0 0;
+    padding: 25px 44px 0;
 }
 
 /* both upload buttons */
@@ -169,7 +169,7 @@ main > div:first-child button {
 }
 
 /* labels above inputs */
-#tone-workspace labe,
+#tone-workspace label,
 #track-workspace label {
     font-size: 16px;
     margin-bottom: 6px
@@ -289,5 +289,44 @@ input[type="file"]::file-selector-button {
     width: 100%;
 }
 
+/* library storage */
 
+footer {
+    background-color: var(--panel);
+    border-radius: 35px;
+    margin: 22px 4 px 0;
+    padding: 20px 4%;
+}
+
+footer h2 {
+    color: var(--brown);
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    margin: 0 0 8px;
+}
+
+/* storage information background */
+footer section > p:first-of-type {
+    background-color: var(--grey);
+    border-radius: 18px;
+    padding: 13px 8px;
+    font-size: 18px;
+}
+
+#storage-bar {
+    height: 8px;
+    background-color: var(--green);
+    border-radius: 10px;
+}
+
+footer section > p:last-child {
+    font-size: 15px;
+    margin: 10px 0 0;
+}
+
+/* button hover */
+button:gover {
+    filter: brightness(0.9);
+}
 
